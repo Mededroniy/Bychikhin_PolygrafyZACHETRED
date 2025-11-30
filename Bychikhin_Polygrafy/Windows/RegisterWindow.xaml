@@ -1,0 +1,72 @@
+﻿<Window x:Class="Bychikhin_Polygrafy.RegisterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Регистрация нового администратора" 
+        Height="700" Width="480"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+
+    <Window.Resources>
+        <Style TargetType="TextBox">
+            <Setter Property="Padding" Value="8"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,10"/>
+        </Style>
+        <Style TargetType="PasswordBox">
+            <Setter Property="Padding" Value="8"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,10"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="FontSize" Value="10"/>
+            <Setter Property="Foreground" Value="#7f8c8d"/>
+            <Setter Property="FontStyle" Value="Italic"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Background="#ecf0f1">
+        <StackPanel Margin="25">
+            
+            <StackPanel HorizontalAlignment="Center" Margin="0,0,0,20">
+                <TextBlock Text="👨‍💼" FontSize="28" HorizontalAlignment="Center"/>
+                <TextBlock Text="Регистрация администратора" FontSize="16" FontWeight="Bold" 
+                          HorizontalAlignment="Center" Foreground="#2c3e50"/>
+            </StackPanel>
+
+           
+            <TextBlock Text="Данные администратора:" FontWeight="SemiBold" Foreground="#2c3e50" 
+                      FontSize="12" Margin="0,0,0,5"/>
+
+            <TextBlock Text="ФИО:" FontWeight="SemiBold" Foreground="#2c3e50"/>
+            <TextBox x:Name="FullNameTextBox"/>
+            <TextBlock Text="Введите полное имя"/>
+
+            <TextBlock Text="Логин:" FontWeight="SemiBold" Foreground="#2c3e50"/>
+            <TextBox x:Name="UsernameTextBox"/>
+            <TextBlock Text="Придумайте логин"/>
+
+            <TextBlock Text="Пароль:" FontWeight="SemiBold" Foreground="#2c3e50"/>
+            <PasswordBox x:Name="PasswordBox"/>
+            <TextBlock Text="Придумайте пароль"/>
+
+            <TextBlock Text="Подтверждение пароля:" FontWeight="SemiBold" Foreground="#2c3e50"/>
+            <PasswordBox x:Name="ConfirmPasswordBox"/>
+            <TextBlock Text="Повторите пароль"/>
+
+            <TextBlock Text="Код доступа:" FontWeight="SemiBold" Foreground="#2c3e50"/>
+            <PasswordBox x:Name="AccessCodeBox"/>
+            <TextBlock Text="Введите код доступа для регистрации"/>
+
+            
+            <TextBlock x:Name="ErrorText" Foreground="#e74c3c" FontWeight="SemiBold" 
+                      TextWrapping="Wrap" Margin="0,10,0,10" Visibility="Collapsed"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,50,0,0">
+                <Button Content="Зарегистрировать" Click="Register_Click" 
+                       Width="160" Background="#27ae60" Foreground="White" Margin="0,0,10,0"/>
+                <Button Content="Отмена" Click="Cancel_Click" 
+                       Width="160" Background="#95a5a6" Foreground="White"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

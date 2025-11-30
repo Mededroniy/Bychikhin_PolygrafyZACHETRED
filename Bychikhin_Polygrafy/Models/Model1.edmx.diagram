@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="9119a331f4eb4dc68ebb267fe01db7ae" Name="Diagram1" ZoomLevel="69">
+        <EntityTypeShape EntityType="Model.Devices" Width="1.5" PointX="4.75" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DeviceTypes" Width="1.5" PointX="2.5" PointY="6" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Employees" Width="1.5" PointX="4.75" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Maintenance" Width="1.5" PointX="7" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Manufacturers" Width="1.5" PointX="2.5" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.PrintJobs" Width="1.5" PointX="10" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Supplies" Width="1.5" PointX="7" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.sysdiagrams" Width="1.5" PointX="7.5" PointY="1.5" IsExpanded="true" />
+        <AssociationConnector Association="Model.FK__Devices__Manufac__47DBAE45" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK__Devices__TypeID__46E78A0C" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK__Maintenan__Devic__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK__PrintJobs__Devic__5535A963" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK__Supplies__Device__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK__Maintenan__Emplo__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK__PrintJobs__Emplo__5629CD9C" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

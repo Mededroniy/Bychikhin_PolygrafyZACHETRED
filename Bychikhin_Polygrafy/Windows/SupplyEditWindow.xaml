@@ -1,0 +1,41 @@
+﻿<Window x:Class="Bychikhin_Polygrafy.SupplyEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление расходного материала" 
+        Height="400" Width="450"
+        WindowStartupLocation="CenterOwner">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <Label Content="Устройство:"/>
+            <ComboBox x:Name="DeviceComboBox" Margin="0,0,0,10"/>
+
+            <Label Content="Тип материала:"/>
+            <ComboBox x:Name="SupplyTypeComboBox" Margin="0,0,0,10"/>
+
+            <Label Content="Название:"/>
+            <TextBox x:Name="NameTextBox" Margin="0,0,0,10"/>
+
+            <Label Content="Текущий уровень (%):"/>
+            <TextBox x:Name="CurrentLevelTextBox" Margin="0,0,0,10"/>
+
+        
+            <Label Content="Минимальный уровень (%):"/>
+            <TextBox x:Name="MinLevelTextBox" Text="10" Margin="0,0,0,10"/>
+
+            <Label Content="Дата последней замены:"/>
+            <DatePicker x:Name="LastReplacementDatePicker" Margin="0,0,0,10"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Сохранить" Click="Save_Click" Width="80" Margin="0,0,10,0"
+                   Background="#27ae60" Foreground="White"/>
+            <Button Content="Отмена" Click="Cancel_Click" Width="80"/>
+        </StackPanel>
+    </Grid>
+</Window>
